@@ -1,0 +1,9 @@
+{
+    "search.useGlobalIgnoreFiles": false,
+    "markdown.copyFiles.destination": {
+        ".git": ""
+    },
+    "javascript.preferences.autoImportFileExcludePatterns": [
+        "git."
+    ]
+}
